@@ -1,0 +1,79 @@
+{
+  "schema": "tesla-appstore-index/v2",
+  "repo": {
+    "id": "lanniai-carplay",
+    "name": "PlaidBox 原生 CarPlay (Atom 自建)",
+    "maintainer": "lanniai",
+    "homepage": "https://lanniai.github.io/plaidbox-repo",
+    "updated_at": "2026-12-31T08:05:47Z",
+    "pubkey_ecdsa_p256_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAElzbB4EqzcyXBAkjAHasVCKXp4FFx\nCgLRvytGZlIoOUv6EBn+wNPjmrT0373wwLwJujSA16xXtQZYyfy7oncd9A==\n-----END PUBLIC KEY-----\n",
+    "pubkey_sha256": "930f81b479a7a38957e19531fa1d7359cfe8776e85d0d41ff790ac00a917b09b"
+  },
+  "packages": [
+    {
+      "app_id": "carplay.native",
+      "name": "PlaidBox 原生 CarPlay",
+      "launcher_title_ascii": "CarPlay",
+      "summary": "纯软件离线 MFi 零盒子 Apple CarPlay：支持车机自建 5GHz 专属热点（ve-cp0 双频并发 + 无网关 DHCP 保留手机 5G 上网）与共享 Wi-Fi 双模式切换 + 原车蓝牙零外设无线（含 S3 休眠唤醒自愈）+ 手套箱 USB 即插即用、1920×1200 16:10 60fps 满屏与原车音响直出。",
+      "category": "tools",
+      "type": "webapp",
+      "surfaces": [
+        "dock",
+        "statusbar",
+        "switch"
+      ],
+      "switch_meta": {
+        "title": "PlaidBox 原生 CarPlay 引擎",
+        "subtitle_on": "纯软件离线 MFi 有线/无线 CarPlay 引擎运行中 (:49530)",
+        "subtitle_off": "CarPlay 后台引擎已暂停（0 占用）",
+        "default_enabled": true
+      },
+      "version": "1.0.19",
+      "glyph": "CP",
+      "color": "linear-gradient(135deg,#3e6ae1,#1d4ed8)",
+      "icon_url": "https://lanniai.github.io/plaidbox-repo/icons/carplay.native.png",
+      "package_url": "https://lanniai.github.io/plaidbox-repo/pkgs/carplay.native-1.0.19.tpkg.tar.gz",
+      "sha256": "e3e97f4b6be597a1e706dd58dd8a14cd85f0b0b4927e297499a9054ae43ce0f6",
+      "size_bytes": 4022365,
+      "min_os_arch": "x86_64",
+      "max_glibc": "2.34",
+      "min_store_version": "",
+      "permission_level": "L4",
+      "permissions": [
+        "net.internet",
+        "vehicle.bridge_9010",
+        "fs.usb_media",
+        "fs.persistent_rw",
+        "host.root_exec",
+        "host.companion_service",
+        "drive.allow_in_drive"
+      ],
+      "runtime": {
+        "allow_in_drive": true,
+        "network_mode": "internet",
+        "allowed_domains": [],
+        "cgroup_memory_mb": 512
+      },
+      "compatibility": {
+        "platforms": [
+          "infoz"
+        ],
+        "cpuid_dispatched_elf": true,
+        "fw_min": "2024.14",
+        "fw_max": "",
+        "min_chromium": 115,
+        "vehicles": [
+          "3",
+          "y",
+          "s",
+          "x",
+          "ct"
+        ],
+        "orientations": [
+          "landscape"
+        ]
+      },
+      "changelog": "v1.0.19 全面升级无线 CarPlay 蓝牙直连与设备管理：1）向 BlueZ 注册 CarPlay 车机服务 (d31fbf50-...) 与 Accessory iAP2 RFCOMM 服务端 (decacaff) + Car Audio 广播类 + 自动 SSP 配对代理，待机页直接广播至 iPhone「设置 → 通用 → CarPlay 车载 → 其他汽车」，手机可直接点击配对秒连（无需先插线）；2）待机页与设置新增一键「恢复原车蓝牙」按钮，随时恢复原厂蓝牙栈连接之前配对的原车旧设备；3）设置页新增「已配对手机管理」，支持查看所有已配对/附近 iPhone 并一键连接、断开或忽略设备。"
+    }
+  ]
+}
